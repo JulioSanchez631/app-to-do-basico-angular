@@ -1,0 +1,39 @@
+li{
+  display:flex;
+  gap:16px;
+  list-style-type: none;
+  background-color: #55C1FF;
+  width: clamp(400px,600px,800px);
+  padding:12px;
+  border-radius:12px;
+}
+
+li .tarjeta-info{
+  width: 80%;
+}
+
+li .tarjeta-acciones{
+  display:flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+li span{
+  width: 80%;
+}
+
+li p{
+  width: 80%;
+}
+
+.completado{
+  background-color: green;
+}
+
+.contraste{
+  color:black;
+}
+
+.sinContraste{
+  color:gray;
+}

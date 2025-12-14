@@ -1,0 +1,11 @@
+  <li class="{{ tareaDatos.completado ? 'completado' : 'incompleto' }}">
+    <div class="tarjeta-info">
+      <span>{{ tareaDatos.titulo }}</span>
+      <p class="{{ tareaDatos.completado ? 'contraste' : 'sinContraste' }}">{{ tareaDatos.descripcion }}</p>
+    </div>
+    <div class="tarjeta-acciones">
+      <button (click)="eliminarTarea()">Eliminar</button>
+      <button (click)="marcarCompletado()">Completado</button>
+    </div>
+  </li>
+

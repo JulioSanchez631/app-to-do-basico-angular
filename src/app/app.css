@@ -1,0 +1,31 @@
+main{
+  display:flex;
+  flex-direction:column;
+  gap:22px;
+  align-items: center;
+}
+
+main h2{
+  color: var(--color-1);
+  font-size:34px;
+}
+
+main .formulario{
+  width: 30%;
+  text-align: center;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+main .formulario input, main .formulario button{
+  padding:6px;
+  font-size:16px;
+}
+
+.listado-tareas{
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap:12px;
+}
